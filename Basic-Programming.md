@@ -6,11 +6,13 @@
 * Find if a number exists in an array of numbers
 * Reverse a string without using any built-in function
 
-`
-class Student {
-   int rollNumber;
-   int score;
+`class Student {
+ int rollNumber;`
+
+   long score;
+
    String specialization;
+`sdasdsadsadasdasdasd`
 }
 `
 * Find the 2nd largest number from an array of numbers
