@@ -36,7 +36,7 @@ int[] sortNumbers(int[] numbers){
     Array.sort(numbers); // Not allowed, rather loop through the array to sort them
 }
 ```
-##### Assume Given Class Has Necessary Elements
+##### Assume Given Class is Complete
 When a class is given to you , either assume that the properties are public or have getters/setters for the properties.
 
 ```
