@@ -1,7 +1,7 @@
 # Basic Programming
 
 ### Objective
-BP level is to ensure that a candidate has basic programming & problem solving skills. It does not matter which language he/she is comfortable with , but he/she should be able to understand a problem and should be able to write necessary logic to solve the problem using any programming language.
+This level is to ensure that a candidate has basic programming & problem solving skills. It does not matter which language he/she is comfortable with , but he/she should be able to understand a problem and should be able to write necessary logic to solve the problem using any programming language.
 
 ##### Candidate must be comfortable with the followings :
 
