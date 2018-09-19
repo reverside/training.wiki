@@ -1,7 +1,7 @@
 # Basic Programming
 
 ### Objective
-This level is to ensure that a candidate has basic programming & problem solving skills. It does not matter which language he/she is comfortable with , but he/she should be able to understand a problem and should be able to write necessary logic to solve the problem using any programming language.
+This level is to ensure that a candidate the necessary programming & problem solving skills. It does not matter which language he/she is comfortable with , but he/she should be able to understand a problem and should be able to write necessary logic using any programming language to solve the problem .
 
 ##### Candidate must be comfortable with the followings :
 
@@ -12,7 +12,7 @@ This level is to ensure that a candidate has basic programming & problem solving
 
 ### Rules:
 ##### Write Pseudo Code :
-Pseudocode is an informal way of programming description that does not require any strict programming language syntax. It is used for creating an outline or a rough draft of a program. So you must write pseudo code for the following exercises.
+Pseudocode is an informal way of programming description that does not require any strict programming language syntax. It is used for creating an outline or a rough draft of a program. So you can write pseudo code, matching to the programming language you are comfortable with. Syntax could be wrong , but logic should be correct.  No IDE shoud be used, Use pen/paper or any text editor to write code.
 
 ##### Write Just Method :
 You should only write a method for each exerise. It should not be the main method. Someone should be able to pass data to the method to check the behaviour of the method. Test data should not be hardcoded inside the method. 
@@ -22,15 +22,14 @@ void add() { //Not allowed as this logic will work only for test data 5 & 6
   int b = 6;
   print(a+b)
 }
-```
-```
+
 public static void main(String args[]){ // Not allowed as this method can not be reusable
    int c = args[0] + args[1];
    print(c)
 }
 ```
 ##### Don't Use Built-in Method or Library
-Do not use any native or thrid party library unless mentioned.
+Do not use any native or thrid party library unless mentioned. Objective of this test is to ensure you have a good control over programming, so do not use any built in function or lib
 ```
 int[] sortNumbers(int[] numbers){
     Array.sort(numbers); // Not allowed, rather loop through the array to sort them
