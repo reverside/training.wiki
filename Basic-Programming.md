@@ -1,5 +1,13 @@
 # Basic Programming
 
+### Rules:
+##### Write Pseudo Code :
+Pseudocode is an informal way of programming description that does not require any strict programming language syntax. It is used for creating an outline or a rough draft of a program. So you must write pseudo code for the following exercises.
+##### Write Just Method :
+You should only write a method in a class for each exerise. It should not be the main method. Someone should be able to pass data to the method to check the behaviour of the method. Test data should not be hardcoded inside the method. 
+###### Don't Use Library
+Do not use any built-in or thrid party libarary unless mentioned. You can use collection classes, if mentioned. 
+
 ### Exercises:
 * Find largest number among 3 numbers 
 * Print numbers from 1 to N , but if number is multiple of 3 it must print FIZZ and if multiple of 5, it must print BUZZ. But if it is multiple of both 3 and 5 it muct print FIZZBUZZ.
