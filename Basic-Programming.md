@@ -27,15 +27,21 @@ void add(){
   int b = 6;
   print(a+b)
 }
-or
+```
+```
 public static void main(String args[]){
    int a = 5;
    int b = 6;
    int c = a + b;
    print(c)
 }
-
 ```
+```
+String reverse(String str){
+    str.reverse(); // Not allowed , rather loop through the each character to reverse
+}
+```
+
 
 ### Exercises:
 * Find largest number among 3 numbers 
