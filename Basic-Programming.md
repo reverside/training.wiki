@@ -9,7 +9,8 @@ You should only write a method in a class for each exerise. It should not be the
 Do not use any native or thrid party library unless mentioned.
 
 ###### examples:
-Exercise : 
+Exercise :
+ 
 Write a program to add any two numbers
 
 Progarm :
@@ -17,6 +18,23 @@ Progarm :
 int add(int num1, int num2) {
     return num1 + num2;
 }
+```
+
+Don't Do:
+```
+void add(){
+  int a = 5;
+  int b = 6;
+  print(a+b)
+}
+or
+public static void main(String args[]){
+   int a = 5;
+   int b = 6;
+   int c = a + b;
+   print(c)
+}
+
 ```
 
 ### Exercises:
