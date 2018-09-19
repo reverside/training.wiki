@@ -3,19 +3,46 @@
 ### Rules:
 ##### Write Pseudo Code :
 Pseudocode is an informal way of programming description that does not require any strict programming language syntax. It is used for creating an outline or a rough draft of a program. So you must write pseudo code for the following exercises.
-##### Write Just Method :
-You should only write a method in a class for each exerise. It should not be the main method. Someone should be able to pass data to the method to check the behaviour of the method. Test data should not be hardcoded inside the method. 
-##### Don't Use Library
-Do not use any native or thrid party library unless mentioned.
 
-Example:
+##### Write Just Method :
+You should only write a method for each exerise. It should not be the main method. Someone should be able to pass data to the method to check the behaviour of the method. Test data should not be hardcoded inside the method. 
 ```
-int[] sort(int[] numbers){
+void add() { //Not allowed as this logic will work only for test data 5 & 6
+  int a = 5;
+  int b = 6;
+  print(a+b)
+}
+```
+```
+public static void main(String args[]){ // Not allowed as this method can not be reusable
+   int c = args[0] + args[1];
+   print(c)
+}
+
+##### Don't Use Built-in Method or Library
+Do not use any native or thrid party library unless mentioned.
+```
+int[] sortNumbers(int[] numbers){
     Array.sort(numbers); // Not allowed, rather loop through the array to sort them
 }
 ```
+##### Assume Given Class Has Necessary Elements
+When a class is given to you , either assume that the properties are public or have getters/setters for the properties.
 
-###### examples:
+```
+ class Person {
+    String name;
+ }
+ Person p = new Person();
+ // Either of the below will be correct
+ p.name = "reverside";
+ print(p.name);
+ or 
+ p.setName("reverside");
+ print(p.getName());
+```
+
+###### example:
 Exercise :
  
 Write a program to add any two numbers
@@ -26,26 +53,6 @@ int add(int num1, int num2) {
     return num1 + num2;
 }
 ```
-
-Don't Do:
-```
-void add(){
-  int a = 5;
-  int b = 6;
-  print(a+b)
-}
-```
-```
-public static void main(String args[]){
-   int a = 5;
-   int b = 6;
-   int c = a + b;
-   print(c)
-}
-```
-
-
-
 ### Exercises:
 * Find largest number among 3 numbers 
 * Print numbers from 1 to N , but if number is multiple of 3 it must print FIZZ and if multiple of 5, it must print BUZZ. But if it is multiple of both 3 and 5 it muct print FIZZBUZZ.
