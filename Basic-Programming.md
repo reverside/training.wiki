@@ -13,11 +13,11 @@ Exercise :
 Write a program to add any two numbers
 
 Progarm :
-`int add(int num1, int num2) {
-
+```
+int add(int num1, int num2) {
     return num1 + num2;
-
-}`
+}
+```
 
 ### Exercises:
 * Find largest number among 3 numbers 
