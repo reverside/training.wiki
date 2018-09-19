@@ -18,7 +18,7 @@ public static void main(String args[]){ // Not allowed as this method can not be
    int c = args[0] + args[1];
    print(c)
 }
-
+```
 ##### Don't Use Built-in Method or Library
 Do not use any native or thrid party library unless mentioned.
 ```
@@ -33,7 +33,9 @@ When a class is given to you , either assume that the properties are public or h
  class Person {
     String name;
  }
+
  Person p = new Person();
+
  // Either of the below will be correct
  p.name = "reverside";
  print(p.name);
