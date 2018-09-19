@@ -8,6 +8,15 @@ You should only write a method in a class for each exerise. It should not be the
 ##### Don't Use Library
 Do not use any native or thrid party library unless mentioned.
 
+###### examples:
+Exercise : 
+Write a program to add any two numbers
+
+Progarm :
+`int add(int num1, int num2) {
+    return num1 + num2;
+}`
+
 ### Exercises:
 * Find largest number among 3 numbers 
 * Print numbers from 1 to N , but if number is multiple of 3 it must print FIZZ and if multiple of 5, it must print BUZZ. But if it is multiple of both 3 and 5 it muct print FIZZBUZZ.
