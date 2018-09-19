@@ -7,7 +7,8 @@
 * Reverse a string without using any built-in function
 
  Given :
-`class Student { int rollNumber; long score; String specialization; }`
-* Find the 2nd topper from an array of Students
-* Sort an array of Students in an ascedning order based on their roll number
-* Group the students based on their specialization
+`class Student { int rollNumber; long score; String subject; }`
+* Find the 2nd topper from an array of students
+* Sort an array of students in an ascedning order based on their roll number
+* Find number of students for each subject from an array of students
+* Find the toppers in each subject from an arry of students
