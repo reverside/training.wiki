@@ -1,5 +1,15 @@
 # Basic Programming
 
+### Objective
+BP level is to ensure that a candidate has basic programming & problem solving skills. It does not matter which language he/she is comfortable with , but he/she should be able to understand a problem and should be able to write necessary logic to solve the problem using any programming language.
+
+##### Candidate must be comfortable with the followings :
+
+* function
+* variable
+* condition
+* iteration 
+
 ### Rules:
 ##### Write Pseudo Code :
 Pseudocode is an informal way of programming description that does not require any strict programming language syntax. It is used for creating an outline or a rough draft of a program. So you must write pseudo code for the following exercises.
