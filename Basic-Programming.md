@@ -14,7 +14,9 @@ Write a program to add any two numbers
 
 Progarm :
 `int add(int num1, int num2) {
+
     return num1 + num2;
+
 }`
 
 ### Exercises:
