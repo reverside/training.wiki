@@ -8,6 +8,13 @@ You should only write a method in a class for each exerise. It should not be the
 ##### Don't Use Library
 Do not use any native or thrid party library unless mentioned.
 
+Example:
+```
+int[] sort(int[] numbers){
+    Array.sort(numbers); // Not allowed, rather loop through the array to sort them
+}
+```
+
 ###### examples:
 Exercise :
  
@@ -36,11 +43,7 @@ public static void main(String args[]){
    print(c)
 }
 ```
-```
-String reverse(String str){
-    str.reverse(); // Not allowed , rather loop through the each character to reverse
-}
-```
+
 
 
 ### Exercises:
