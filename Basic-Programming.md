@@ -70,9 +70,15 @@ int add(int num1, int num2) {
 * Find if a number exists in an array of numbers
 * Reverse a string without using any built-in function
 
- Given :
-`class Student { int rollNumber; long score; String subject; }`
+Given :
+``` 
+class Student { 
+    int rollNumber; 
+    long score; 
+    String subject; 
+}
+```
 * Find the 2nd topper from an array of students
-* Sort an array of students in an ascedning order based on their roll number
 * Find number of students for each subject from an array of students
-* Find the toppers in each subject from an arry of students
+* Find the toppers in each subject from an array of students
+* Sort an array of students in an ascending order based on their roll number
